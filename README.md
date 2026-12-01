@@ -1,16 +1,11 @@
-*Intuz — Your automation partner, one workflow at a time.*
-
-<p align="center">
-  <picture>
-    <img alt="Banner Image" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
-  </picture>
-</p>
-
-[Intuz](https://www.intuz.com) helps organizations orchestrate AI, automation, and enterprise systems through scalable workflows. Our repository showcases proven implementations across healthcare, operations, customer support, document processing, sales, and back-office functions, enabling teams to accelerate automation initiatives without starting from scratch.
-
-[N8N Creator](https://n8n.io/creators/intuz/) · [AI Automation Company](https://www.intuz.com/company/) · [AI Chatbot Development](https://www.intuz.com/ai-agents-for-business-automation/) · [For Custom Workflow Automation](https://www.intuz.com/get-started/)
-
 # Summarize meeting transcripts with GPT-4o, Jira, Notion, Slack, and Sheets
+
+Automate meeting transcript processing by extracting summaries with GPT-4o, creating Jira issues, posting recaps to Notion and Slack, and scheduling reminders via Google Sheets.
+
+**Import this workflow:** [n8n.io template](https://n8n.io/workflows/19780-summarize-meeting-transcripts-with-gpt-4o-jira-notion-slack-and-sheets/) · [workflow.json](workflow.json)  
+**Built by [Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)**, n8n Creator. Need it customized? [Talk to us](https://www.intuz.com/get-started/).
+
+![Summarize meeting transcripts with GPT-4o, Jira, Notion, Slack, and Sheets workflow in the n8n editor](workflow-canvas.png)
 
 ## Quick overview
 
@@ -55,21 +50,28 @@ It schedules 24-hour-before-due Slack reminders via Google Sheets and sends due 
 
 ## Related n8n templates from Intuz
 
-- [Scrape Y Combinator company and founder data with Apify and log it into Google Sheets — a ready prospecting list from any filtered YC search. Self-hosted n8n only.](https://github.com/Intuz-production/Y-Combinator-Startup-Scraper)
-- [An n8n workflow that automates Jira support ticket follow-ups by sending acknowledgements and CSAT surveys via WhatsApp and Gmail, saving responses back to Jira, and optionally adding HubSpot CRM notes.](https://github.com/Intuz-production/Jira-Support-CSAT-Automation)
-- [INTUZ introduces React Native IoT Device Onboarding Module component which helps you with the Onboarding of the IoT device using the WiFi network You can directly use this in your react native project by following the below steps](https://github.com/Intuz-production/React-Native-IoT-Device-Onboarding)
+- [Send engineering daily digest to Slack with Jira, GitHub, OpenAI, and Google Sheets](https://github.com/Intuz-production/Automate-Engineering-Digest)
+- [Auto-create GitHub PRs & JIRA updates from git commit commands (multi-repo)](https://github.com/Intuz-production/GitHub-PR-Automation)
+- [Triage legal conflict checks from Slack with GPT-4o-mini and Google Sheets](https://github.com/Intuz-production/Automate-Legal-Conflict-Checks)
 
 [See all of Intuz's free n8n templates](https://www.intuz.com/n8n-workflow-automation-templates/)
 
-## Connect with us
+## About Intuz
+
+<p align="center">
+  <img alt="Intuz: your automation partner, one workflow at a time" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
+</p>
 
 Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate.
 
-* **Website:** [https://www.intuz.com](https://www.intuz.com)
-* **Email:** [getstarted@intuz.com](mailto:getstarted@intuz.com)
-* **LinkedIn:** https://www.linkedin.com/company/intuz/
-* **Get Started:** https://n8n.partnerlinks.io/intuz
+- [Free n8n workflow templates from Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)
+- [Intuz on n8n.io](https://n8n.io/creators/intuz/)
+- [Workflow automation services](https://www.intuz.com/workflow-automation-services/)
+- [AI consulting company](https://www.intuz.com/ai-transformation-services/)
+- [Try n8n Cloud](https://n8n.partnerlinks.io/intuz)
+- Email: [getstarted@intuz.com](mailto:getstarted@intuz.com)
+- LinkedIn: [linkedin.com/company/intuz](https://www.linkedin.com/company/intuz/)
 
-## For Custom Workflow Automation
+## Need a custom workflow?
 
-[Click here - Get Started](https://www.intuz.com/get-started/)
+[Talk to Intuz about a custom n8n or AI workflow](https://www.intuz.com/get-started/)
