@@ -51,7 +51,7 @@ It schedules 24-hour-before-due Slack reminders via Google Sheets and sends due 
 ## Related n8n templates from Intuz
 
 - [Send engineering daily digest to Slack with Jira, GitHub, OpenAI, and Google Sheets](https://github.com/Intuz-production/Automate-Engineering-Digest)
-- [Auto-create GitHub PRs & JIRA updates from git commit commands (multi-repo)](https://github.com/Intuz-production/GitHub-PR-Automation)
+- [Auto-create GitHub PRs & JIRA updates from git commit commands (multi-repo)](https://github.com/Intuz-production/GitHub-PR-Jira-Automation-Multi-Repo)
 - [Triage legal conflict checks from Slack with GPT-4o-mini and Google Sheets](https://github.com/Intuz-production/Automate-Legal-Conflict-Checks)
 
 [See all of Intuz's free n8n templates](https://www.intuz.com/n8n-workflow-automation-templates/)
